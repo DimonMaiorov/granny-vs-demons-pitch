@@ -4,6 +4,25 @@ const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const scenePlayer = $('#scene-player');
 const dialog = $('#film-dialog');
 const filmPlayer = $('#film-player');
+const hostedVideoBase = location.origin === 'https://dimonmaiorov.github.io' && location.pathname.startsWith('/granny-vs-demons-pitch/')
+  ? 'https://raw.githubusercontent.com/DimonMaiorov/granny-vs-demons-pitch/main/' : '';
+
+function setVideoSources(video, path) {
+  const urls = hostedVideoBase ? [hostedVideoBase + path, path] : [path];
+  video.replaceChildren(...urls.map(url => {
+    const source = document.createElement('source');
+    source.type = 'video/mp4';
+    source.src = url;
+    return source;
+  }));
+  video.load();
+}
+
+if (hostedVideoBase) {
+  for (const source of document.querySelectorAll('video > source[src]')) {
+    setVideoSources(source.parentElement, source.getAttribute('src'));
+  }
+}
 const inRussian = document.documentElement.lang === 'ru';
 const gameplayTitle = inRussian ? 'Забег на бабулиной ферме' : 'A run on Granny’s farm';
 const languageSwitch = $('.language-switch');
@@ -83,7 +102,7 @@ for (const button of scenes) {
     $('#scene-label').textContent = title;
     scenePlayer.setAttribute('aria-label', title);
     scenePlayer.poster = 'media/' + id + '.webp';
-    scenePlayer.src = 'media/' + id + '.mp4';
+    setVideoSources(scenePlayer, 'media/' + id + '.mp4');
     clips.get(scenePlayer).allowed = true;
     labelToggle(scenePlayer.parentElement, scenePlayer);
     if (window.matchMedia('(max-width:650px)').matches) {
@@ -125,7 +144,7 @@ for (const link of document.querySelectorAll('[data-film], [data-meta-shot]')) {
       $('#film-title').textContent = gameplayTitle;
       filmPlayer.setAttribute('aria-label', gameplayTitle);
       filmPlayer.poster = 'media/gameplay.webp';
-      filmPlayer.src = link.href;
+      setVideoSources(filmPlayer, link.getAttribute('href'));
     }
     document.body.classList.add('has-film');
     dialog.showModal();
@@ -139,7 +158,7 @@ dialog.addEventListener('click', event => { if (event.target === dialog) dialog.
 dialog.addEventListener('close', () => {
   if (!filmPlayer.hidden) {
     filmPlayer.pause();
-    filmPlayer.removeAttribute('src');
+    filmPlayer.replaceChildren();
     filmPlayer.load();
   }
   metaDetail.removeAttribute('src');
