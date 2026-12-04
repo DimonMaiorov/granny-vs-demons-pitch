@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17131b">
+  <meta name="description" content="Granny vs Demons is a free-to-play mobile survival shooter. Watch Granny fight through the farm, stack upgrades and take on the Pig Rider.">
+  <title>Granny vs Demons — Publisher Pitch</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="icon" href="media/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="pitch.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#gameplay">Skip to gameplay</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a href="#top" class="brand" aria-label="Granny vs Demons home"><img src="media/wordmark.webp" width="1617" height="915" alt="Granny vs Demons"></a>
+    <nav aria-label="Pitch chapters"><a href="#gameplay">Gameplay</a><a href="#arsenal"><span class="nav-long">Gun rack</span><span class="nav-short">Guns</span></a><a href="#meta">Meta</a><a href="#publishing">Publishing</a></nav>
+    <a class="nav-watch" href="media/gameplay.mp4" data-film="gameplay"><span class="tri" aria-hidden="true"></span> Watch gameplay</a>
+    <a class="language-switch" href="ru.html" hreflang="ru" lang="ru" aria-label="Перейти на русский" title="Русский">RU</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-picture" src="media/farm-invasion.webp" width="1300" height="941" alt="Granny fires both pistols as demons crowd her farm." fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="eyeline"><span></span> Free-to-play mobile survival shooter</div>
+        <h1 id="hero-title" class="hero-wordmark"><img src="media/wordmark.webp" width="1617" height="915" alt="Granny vs Demons" fetchpriority="high"></h1>
+        <p>Demons broke through the fence. Granny went out in her slippers with a gun in each hand.</p>
+        <div class="hero-actions">
+          <a class="action" href="media/gameplay.mp4" data-film="gameplay"><span class="tri" aria-hidden="true"></span> Watch gameplay</a>
+          <a class="build-link" href="https://github.com/DimonMaiorov/granny-vs-demons-pitch/releases/download/android-9d670f86/Granny-vs-Demons.apk">Download Android APK</a>
+        </div>
+      </div>
+      <aside class="glimpse" aria-label="In-game preview">
+        <button class="clip-preview" type="button" aria-label="Play farm preview">
+          <video id="peek" width="408" height="216" muted loop playsinline preload="none" poster="media/peek.webp" aria-label="A horde of demons chases Granny past the farm wagon"><source src="media/peek.mp4" type="video/mp4"></video>
+        </button>
+        <div class="glimpse-foot"><span><i aria-hidden="true"></i> In-game footage</span></div>
+      </aside>
+    </div>
+  </section>
+  <section class="run paper" id="gameplay" aria-labelledby="fight-title">
+    <div class="wrap run-layout">
+      <div class="run-copy">
+        <p class="kicker"><span></span> Gameplay</p>
+        <h2 class="display" id="fight-title">One thumb.<br><em>Two guns.</em></h2>
+        <p class="intro">Drag to dodge. Granny shoots the nearest demon. Pick up the loot enemies drop and choose one of three abilities.</p>
+        <div class="scene-list" aria-label="Choose a gameplay clip">
+          <button data-scene="dodge" aria-pressed="true"><i class="scene-key"></i><span><b>Dodge the pack</b><small>Draw the demons out into the open.</small></span><span class="duration">0:06</span></button>
+          <button data-scene="lightning" aria-pressed="false"><i class="scene-key"></i><span><b>Choose your upgrades</b><small>Stack abilities until sawblades circle Granny, her footsteps leave a trail of fire and lightning jumps from demon to demon.</small></span><span class="duration">0:09</span></button>
+          <button data-scene="boss" aria-pressed="false"><i class="scene-key"></i><span><b>Fight the Pig Rider</b><small>A demon rides a pig through the farm gate.</small></span><span class="duration">0:14</span></button>
+        </div>
+        <noscript><p><a href="media/lightning.mp4">Watch an upgrade in action</a> · <a href="media/boss.mp4">Watch Pig Rider</a></p></noscript>
+      </div>
+      <div class="screen-print">
+        <div class="screen-ray" aria-hidden="true"></div>
+        <div class="screen-wrap">
+          <button class="clip-preview" type="button" aria-label="Play gameplay preview">
+            <video id="scene-player" playsinline muted loop preload="none" width="480" height="854" poster="media/dodge.webp" aria-label="Dodge the pack"><source src="media/dodge.mp4" type="video/mp4"></video>
+          </button>
+        </div>
+        <div class="print-tab" id="scene-label">Dodge the pack</div>
+      </div>
+    </div>
+  </section>
+  <section class="rack" id="arsenal" aria-labelledby="rack-title">
+    <div class="wrap">
+      <div class="section-line"><div><p class="kicker"><span></span> Loadout</p><h2 class="display" id="rack-title">Granny’s <em>gun rack.</em></h2></div><p>Take a gun in each hand and two spares. Swap either hand’s weapon mid-fight.</p></div>
+      <div class="rack-layout">
+        <div class="weapon-display" aria-live="polite">
+          <div class="weapon-grid"></div><img id="weapon-img" src="media/gun-shotgun.webp" alt="Shotgun">
+          <div class="weapon-card-foot"><div><small>Common · Level 1</small><h3 id="weapon-name">Shotgun</h3></div><span><b id="mag">2</b> <small>rounds</small></span></div>
+        </div>
+        <div class="slots" aria-label="Inspect a weapon">
+          <button data-weapon="pistol" data-name="GL-18" data-mag="7" aria-pressed="false"><img src="media/gun-pistol.webp" loading="lazy" alt=""><b>GL-18</b></button>
+          <button data-weapon="eagle" data-name="Eagle" data-mag="7" aria-pressed="false"><img src="media/gun-eagle.webp" loading="lazy" alt=""><b>Eagle</b></button>
+          <button data-weapon="shotgun" data-name="Shotgun" data-mag="2" aria-pressed="true"><img src="media/gun-shotgun.webp" loading="lazy" alt=""><b>Shotgun</b></button>
+          <button data-weapon="smg" data-name="SMG" data-mag="20" aria-pressed="false"><img src="media/gun-smg.webp" loading="lazy" alt=""><b>SMG</b></button>
+          <button data-weapon="aksu" data-name="AKSU" data-mag="20" aria-pressed="false"><img src="media/gun-aksu.webp" loading="lazy" alt=""><b>AKSU</b></button>
+          <button data-weapon="minigun" data-name="Minigun" data-mag="50" aria-pressed="false"><img src="media/gun-minigun.webp" loading="lazy" alt=""><b>Minigun</b></button>
+          <button data-weapon="sniper" data-name="Sniper Rifle" data-mag="5" aria-pressed="false"><img src="media/gun-sniper.webp" loading="lazy" alt=""><b>Sniper Rifle</b></button>
+          <button data-weapon="launcher" data-name="Grenade Launcher" data-mag="1" aria-pressed="false"><img src="media/gun-launcher.webp" loading="lazy" alt=""><b>Grenade Launcher</b></button>
+        </div>
+        <figure class="chest-shot">
+          <button class="clip-preview" type="button" aria-label="Play weapon chest preview">
+            <video id="chest-player" playsinline muted loop preload="none" width="720" height="1280" poster="media/chest.webp" aria-label="Granny opens a weapon chest and finds a grenade launcher"><source src="media/chest.mp4" type="video/mp4"></video>
+          </button>
+          <figcaption>Weapon chest</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section class="meta paper" id="meta" aria-labelledby="meta-title">
+  <div class="wrap">
+    <h2 class="display" id="meta-title">Meta<em>.</em></h2>
+    <div class="meta-grid">
+      <a class="meta-card" data-meta-shot href="media/meta-upgrade-full.webp" aria-label="Upgrade weapons — view full screenshot">
+        <h3>Upgrade weapons<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-upgrade.webp" width="1080" height="1404" alt="Level 4 SMG with its stats and coin upgrade button." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-craft-full.webp" aria-label="Craft rarer guns — view full screenshot">
+        <h3>Craft rarer guns<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-craft.webp" width="1080" height="1404" alt="Four matching shotguns fill the crafting slots for a rare shotgun." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-skill-full.webp" aria-label="Level up Granny — view full screenshot">
+        <h3>Level up Granny<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-skill.webp" width="1080" height="1404" alt="Granny’s skill tree with the Attack Range upgrade selected." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-skins-full.webp" aria-label="Buy skins — view full screenshot">
+        <h3>Buy skins<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-skins.webp" width="1080" height="1404" alt="Zombie Granny wearing the selected skin, with its coin price and both outfit portraits." loading="lazy">
+      </a>
+      <a class="meta-card meta-map" data-meta-shot href="media/meta-map-full.webp" aria-label="Location map — view full screenshot">
+        <h3>Location map<span aria-hidden="true">↗</span></h3>
+        <picture>
+          <source media="(max-width:650px) and (orientation:portrait)" srcset="media/meta-map-wide.webp">
+          <img src="media/meta-map.webp" width="591" height="768" alt="The farm and gas station on Granny’s map, with five stages at each stop." loading="lazy">
+        </picture>
+      </a>
+    </div>
+  </div>
+</section>
+  <section class="publish" id="publishing" aria-labelledby="publish-title">
+    <div class="wrap publish-grid">
+      <div class="publish-copy"><p class="kicker"><span></span> Publishing partnership</p><h2 class="display" id="publish-title">Looking for<br><em>a publisher.</em></h2>
+        <p class="intro">We want to launch Granny vs Demons on mobile and earn $1 million together.</p>
+        <a class="action" href="https://github.com/DimonMaiorov/granny-vs-demons-pitch/releases/download/android-9d670f86/Granny-vs-Demons.apk"><span class="download-symbol" aria-hidden="true">↓</span> Download Android APK</a>
+        <p class="build-note"><a href="media/gameplay.mp4" download="Granny vs Demons - Gameplay.mp4">Download gameplay video</a></p>
+      </div>
+      <figure class="key-poster"><img src="media/hero.webp" width="1200" height="1600" loading="lazy" alt="Official Granny vs Demons poster"></figure>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="#top">Granny vs Demons</a><span>Publisher pitch</span></div></footer>
+<dialog id="film-dialog" aria-labelledby="film-title">
+  <div class="film-shell">
+    <div class="film-head"><h2 id="film-title">Gameplay</h2><button type="button" id="close-film" aria-label="Close viewer">×</button></div>
+    <img id="meta-detail" alt="" hidden>
+    <video id="film-player" playsinline controls preload="none"></video>
+  </div>
+</dialog>
+</body>
+</html>
+

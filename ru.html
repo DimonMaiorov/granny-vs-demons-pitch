@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17131b">
+  <meta name="description" content="Granny vs Demons — мобильный шутер на выживание. Геймплей, арсенал бабули, улучшения и бой с боссом на ферме.">
+  <title>Granny vs Demons — презентация для издателя</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="icon" href="media/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="pitch.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#gameplay">Перейти к геймплею</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a href="#top" class="brand" aria-label="Granny vs Demons — в начало"><img src="media/wordmark.webp" width="1617" height="915" alt="Granny vs Demons"></a>
+    <nav aria-label="Разделы презентации"><a href="#gameplay">Геймплей</a><a href="#arsenal"><span class="nav-long">Арсенал</span><span class="nav-short">Арсенал</span></a><a href="#meta">Мета</a><a href="#publishing">Издателю</a></nav>
+    <a class="nav-watch" href="media/gameplay.mp4" data-film="gameplay"><span class="tri" aria-hidden="true"></span> Смотреть геймплей</a>
+    <a class="language-switch" href="index.html" hreflang="en" lang="en" aria-label="Switch to English" title="English">EN</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-picture" src="media/farm-invasion.webp" width="1300" height="941" alt="Бабуля стреляет с двух рук. Вокруг неё собираются демоны." fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="eyeline" lang="en"><span></span> Free-to-play mobile survival shooter</div>
+        <h1 id="hero-title" class="hero-wordmark"><img src="media/wordmark.webp" width="1617" height="915" alt="Granny vs Demons" fetchpriority="high"></h1>
+        <p>Демоны проломили забор. Бабуля вышла во двор в тапочках и с пистолетом в каждой руке.</p>
+        <div class="hero-actions">
+          <a class="action" href="media/gameplay.mp4" data-film="gameplay"><span class="tri" aria-hidden="true"></span> Смотреть геймплей</a>
+          <a class="build-link" href="https://github.com/DimonMaiorov/granny-vs-demons-pitch/releases/download/android-9d670f86/Granny-vs-Demons.apk">Скачать APK для Android</a>
+        </div>
+      </div>
+      <aside class="glimpse" aria-label="Фрагмент игры">
+        <button class="clip-preview" type="button" aria-label="Включить видео с фермы">
+          <video id="peek" width="408" height="216" muted loop playsinline preload="none" poster="media/peek.webp" aria-label="Демоны гонятся за бабулей мимо телеги."><source src="media/peek.mp4" type="video/mp4"></video>
+        </button>
+        <div class="glimpse-foot"><span><i aria-hidden="true"></i> Кадры из игры</span></div>
+      </aside>
+    </div>
+  </section>
+  <section class="run paper" id="gameplay" aria-labelledby="fight-title">
+    <div class="wrap run-layout">
+      <div class="run-copy">
+        <p class="kicker"><span></span> Геймплей</p>
+        <h2 class="display" id="fight-title">Один палец.<br><em>Два ствола.</em></h2>
+        <p class="intro">Веди бабулю пальцем между демонами. Она сама стреляет по ближайшему. Собери трофеи с врагов и выбери одну из трёх способностей.</p>
+        <div class="scene-list" aria-label="Выбрать игровой эпизод">
+          <button data-scene="dodge" aria-pressed="true"><i class="scene-key"></i><span><b>Уйти от погони</b><small>Вымани демонов на открытое место.</small></span><span class="duration">0:06</span></button>
+          <button data-scene="lightning" aria-pressed="false"><i class="scene-key"></i><span><b>Выбирай улучшения</b><small>Совмещай способности. Пилы кружат вокруг бабули, молнии скачут по толпе, а за спиной остаётся полоса огня.</small></span><span class="duration">0:09</span></button>
+          <button data-scene="boss" aria-pressed="false"><i class="scene-key"></i><span><b>Бой с наездником</b><small>На ферму врывается демон верхом на свинье.</small></span><span class="duration">0:14</span></button>
+        </div>
+        <noscript><p><a href="media/lightning.mp4">Посмотреть выбор улучшения</a> · <a href="media/boss.mp4">Посмотреть бой с наездником</a></p></noscript>
+      </div>
+      <div class="screen-print">
+        <div class="screen-ray" aria-hidden="true"></div>
+        <div class="screen-wrap">
+          <button class="clip-preview" type="button" aria-label="Включить игровой эпизод">
+            <video id="scene-player" playsinline muted loop preload="none" width="480" height="854" poster="media/dodge.webp" aria-label="Уйти от погони"><source src="media/dodge.mp4" type="video/mp4"></video>
+          </button>
+        </div>
+        <div class="print-tab" id="scene-label">Уйти от погони</div>
+      </div>
+    </div>
+  </section>
+  <section class="rack" id="arsenal" aria-labelledby="rack-title">
+    <div class="wrap">
+      <div class="section-line"><div><p class="kicker"><span></span> Снаряжение</p><h2 class="display" id="rack-title">Бабулин <em>арсенал.</em></h2></div><p>Два ствола в руках, ещё два про запас. Оружие в любой руке можно сменить прямо в бою.</p></div>
+      <div class="rack-layout">
+        <div class="weapon-display" aria-live="polite">
+          <div class="weapon-grid"></div><img id="weapon-img" src="media/gun-shotgun.webp" alt="Дробовик">
+          <div class="weapon-card-foot"><div><small>Обычное · Ур. 1</small><h3 id="weapon-name">Дробовик</h3></div><span><b id="mag">2</b> <small>патрона</small></span></div>
+        </div>
+        <div class="slots" aria-label="Выбрать оружие">
+          <button data-weapon="pistol" data-name="GL-18" data-mag="7" aria-pressed="false"><img src="media/gun-pistol.webp" loading="lazy" alt=""><b>GL-18</b></button>
+          <button data-weapon="eagle" data-name="Eagle" data-mag="7" aria-pressed="false"><img src="media/gun-eagle.webp" loading="lazy" alt=""><b>Eagle</b></button>
+          <button data-weapon="shotgun" data-name="Дробовик" data-mag="2" aria-pressed="true"><img src="media/gun-shotgun.webp" loading="lazy" alt=""><b>Дробовик</b></button>
+          <button data-weapon="smg" data-name="ПП" data-mag="20" aria-pressed="false"><img src="media/gun-smg.webp" loading="lazy" alt=""><b>ПП</b></button>
+          <button data-weapon="aksu" data-name="АКСУ" data-mag="20" aria-pressed="false"><img src="media/gun-aksu.webp" loading="lazy" alt=""><b>АКСУ</b></button>
+          <button data-weapon="minigun" data-name="Миниган" data-mag="50" aria-pressed="false"><img src="media/gun-minigun.webp" loading="lazy" alt=""><b>Миниган</b></button>
+          <button data-weapon="sniper" data-name="Снайперская винтовка" data-mag="5" aria-pressed="false"><img src="media/gun-sniper.webp" loading="lazy" alt=""><b>Снайперская винтовка</b></button>
+          <button data-weapon="launcher" data-name="Гранатомёт" data-mag="1" aria-pressed="false"><img src="media/gun-launcher.webp" loading="lazy" alt=""><b>Гранатомёт</b></button>
+        </div>
+        <figure class="chest-shot">
+          <button class="clip-preview" type="button" aria-label="Посмотреть открытие сундука">
+            <video id="chest-player" playsinline muted loop preload="none" width="720" height="1280" poster="media/chest.webp" aria-label="Бабуля открывает оружейный сундук и находит гранатомёт."><source src="media/chest.mp4" type="video/mp4"></video>
+          </button>
+          <figcaption>Оружейный сундук</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section class="meta paper" id="meta" aria-labelledby="meta-title">
+  <div class="wrap">
+    <h2 class="display" id="meta-title">Мета<em>.</em></h2>
+    <div class="meta-grid">
+      <a class="meta-card" data-meta-shot href="media/meta-upgrade-full.webp" aria-label="Прокачка оружия — открыть экран целиком">
+        <h3>Прокачка оружия<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-upgrade.webp" width="1080" height="1404" alt="Пистолет-пулемёт четвёртого уровня, его характеристики и улучшение за монеты." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-craft-full.webp" aria-label="Крафт оружия — открыть экран целиком">
+        <h3>Крафт оружия<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-craft.webp" width="1080" height="1404" alt="Из четырёх одинаковых дробовиков можно собрать один редкий." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-skill-full.webp" aria-label="Навыки бабули — открыть экран целиком">
+        <h3>Навыки бабули<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-skill.webp" width="1080" height="1404" alt="В дереве навыков бабули выбрано увеличение дальности стрельбы." loading="lazy">
+      </a>
+      <a class="meta-card" data-meta-shot href="media/meta-skins-full.webp" aria-label="Покупка скинов — открыть экран целиком">
+        <h3>Покупка скинов<span aria-hidden="true">↗</span></h3>
+        <img src="media/meta-skins.webp" width="1080" height="1404" alt="Бабуля в облике зомби. На экране видны цена в монетах и два доступных образа." loading="lazy">
+      </a>
+      <a class="meta-card meta-map" data-meta-shot href="media/meta-map-full.webp" aria-label="Карта локаций — открыть экран целиком">
+        <h3>Локации<span aria-hidden="true">↗</span></h3>
+        <picture>
+          <source media="(max-width:650px) and (orientation:portrait)" srcset="media/meta-map-wide.webp">
+          <img src="media/meta-map.webp" width="591" height="768" alt="Ферма и заправка на карте. В каждой локации по пять уровней." loading="lazy">
+        </picture>
+      </a>
+    </div>
+  </div>
+</section>
+  <section class="publish" id="publishing" aria-labelledby="publish-title">
+    <div class="wrap publish-grid">
+      <div class="publish-copy"><p class="kicker"><span></span> Издателю</p><h2 class="display" id="publish-title">Ищем<br><em>издателя.</em></h2>
+        <p class="intro">Хотим вместе выпустить Granny vs Demons на мобильных устройствах и заработать на игре миллион долларов.</p>
+        <a class="action" href="https://github.com/DimonMaiorov/granny-vs-demons-pitch/releases/download/android-9d670f86/Granny-vs-Demons.apk"><span class="download-symbol" aria-hidden="true">↓</span> Скачать APK для Android</a>
+        <p class="build-note"><a href="media/gameplay.mp4" download="Granny vs Demons - Gameplay.mp4">Скачать видео геймплея</a></p>
+      </div>
+      <figure class="key-poster"><img src="media/hero.webp" width="1200" height="1600" loading="lazy" alt="Постер Granny vs Demons"></figure>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="#top">Granny vs Demons</a><span>Презентация для издателя</span></div></footer>
+<dialog id="film-dialog" aria-labelledby="film-title">
+  <div class="film-shell">
+    <div class="film-head"><h2 id="film-title">Геймплей</h2><button type="button" id="close-film" aria-label="Закрыть просмотр">×</button></div>
+    <img id="meta-detail" alt="" hidden>
+    <video id="film-player" playsinline controls preload="none"></video>
+  </div>
+</dialog>
+</body>
+</html>
+
